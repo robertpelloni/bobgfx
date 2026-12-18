@@ -1,0 +1,18 @@
+[submodule "libs/stb"]
+	path = libs/stb
+	url = https://github.com/nothings/stb.git
+[submodule "libs/freetype"]
+	path = libs/freetype
+	url = https://github.com/freetype/freetype.git
+[submodule "libs/harfbuzz"]
+	path = libs/harfbuzz
+	url = https://github.com/harfbuzz/harfbuzz.git
+[submodule "libs/cairo"]
+	path = libs/cairo
+	url = https://gitlab.freedesktop.org/cairo/cairo.git
+[submodule "libs/skia"]
+	path = libs/skia
+	url = https://github.com/google/skia.git
+[submodule "libs/openimageio"]
+	path = libs/openimageio
+	url = https://github.com/AcademySoftwareFoundation/OpenImageIO.git
